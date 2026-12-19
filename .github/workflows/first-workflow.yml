@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
 
 
-  jobs:
-    job-1:
-      runs-on: ubuntu-latest
-      steps:
-        - name: step one
-          run: echo "Hello"
-        - name: step two
-          run: echo "Bye"
+jobs:
+  job-1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: step one
+        run: echo "Hello"
+      - name: step two
+        run: echo "Bye"
